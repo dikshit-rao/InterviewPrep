@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic[email]
+python-dotenv
+google-generativeai
+sentence-transformers
+faiss-cpu
+pypdf
+langchain-text-splitters
+sqlalchemy
+numpy
+bcrypt
+pyjwt

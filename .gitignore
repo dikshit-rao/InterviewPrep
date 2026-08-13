@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# Environment secrets
+.env
+
+# Node
+node_modules/
+dist/
+
+# Backend generated data
+backend/storage/
+backend/uploads/
+backend/vector_db/
+backend/metadata/
+backend/interviewiq.db
+
+# OS / editor
+.DS_Store
+.vscode/
